@@ -1,0 +1,44 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .todo-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 16px 20px;
+      width: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .todo-text {
+      font-size: 16px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    .status-circle {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+    }
+
+    /* Status colors */
+    .pending {
+      background-color: orange;
+    }
+
+    .in-progress {
+      background-color: dodgerblue;
+    }
+
+    .done {
+      background-color: limegreen;
+    }
